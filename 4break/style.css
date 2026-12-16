@@ -1,0 +1,33 @@
+/* Stili globali e rifiniture di base */
+
+:root {
+  --radius-base: 16px;
+}
+
+body {
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  text-rendering: optimizeLegibility;
+}
+
+/* Garanzia per gli angoli a 16px come da specifica K1 */
+.rounded-2xl {
+  border-radius: var(--radius-base);
+}
+
+/* Pulsanti e campi modulo */
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #2F6B4F;
+  outline-offset: 2px;
+}

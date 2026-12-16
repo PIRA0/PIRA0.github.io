@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4break — Cura del cane in pausa pranzo a Milano</title>
+
+  <!-- Google Fonts: Fraunces & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Configurazione Tailwind (Blocco K1 - Palette A: Bosco) -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: '#2F6B4F',
+            accent: '#F2B84B',
+            paper: '#FBF8F2',
+            ink: '#1F2A24',
+            danger: '#B3261E'
+          },
+          fontFamily: {
+            display: ['Fraunces', 'serif'],
+            body: ['Inter', 'sans-serif']
+          },
+          borderRadius: {
+            '2xl': '16px'
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Foglio di stile personalizzato -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-paper text-ink font-body antialiased selection:bg-accent selection:text-ink">
+
+  <!-- Header / Navigazione essenziale -->
+  <header class="w-full border-b border-ink/10 py-5 bg-paper/90 backdrop-blur-sm sticky top-0 z-50">
+    <div class="max-w-5xl mx-auto px-6 flex items-center justify-between">
+      <span class="font-display text-2xl font-bold tracking-tight text-brand">4break</span>
+      <span class="text-xs font-semibold uppercase tracking-wider text-ink/70 bg-ink/5 px-3 py-1 rounded-full border border-ink/10">
+        Milano
+      </span>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO -->
+    <section class="py-16 sm:py-24 border-b border-ink/10">
+      <div class="max-w-5xl mx-auto px-6">
+        <div class="max-w-3xl">
+          <!-- Avviso fase di test -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/20 border border-accent text-ink text-sm font-medium mb-6">
+            <span class="w-2 h-2 rounded-full bg-brand"></span>
+            Servizio in fase di test
+          </div>
+
+          <!-- Tagline -->
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-ink leading-tight sm:leading-tight mb-6">
+            Cura del cane in pausa pranzo a Milano.
+          </h1>
+
+          <!-- Sottotitolo -->
+          <p class="text-lg sm:text-xl text-ink/80 leading-relaxed mb-8">
+            Servizio di cura e passeggiate dedicato a chi lavora fuori casa nelle zone di Porta Romana, Porta Genova e Calvairate. Gestiamo la routine di metà giornata con orari precisi, attenzione ai ritmi del cane e conferma immediata al rientro.
+          </p>
+
+          <!-- Call to action -->
+          <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+            <a href="#iscrizione" class="w-full sm:w-auto inline-flex justify-center items-center px-8 py-4 rounded-2xl bg-brand text-white font-medium text-base shadow-sm hover:opacity-95 transition">
+              Entra in lista d’attesa
+            </a>
+            <span class="text-sm text-ink/70">
+              Operativo dal lunedì al sabato, dalle 11:30 alle 14:30
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. COME FUNZIONA -->
+    <section class="py-16 sm:py-20 border-b border-ink/10">
+      <div class="max-w-5xl mx-auto px-6">
+        <div class="mb-12">
+          <h2 class="font-display text-3xl font-semibold text-ink tracking-tight mb-3">
+            Come funziona
+          </h2>
+          <p class="text-ink/80 text-base max-w-2xl">
+            Un percorso chiaro e organizzato per garantire continuità alla giornata del cane durante l'orario di lavoro.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Passo 1 -->
+          <div class="bg-white/60 border border-ink/10 rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
+            <div>
+              <span class="font-display text-2xl font-bold text-brand block mb-4">01</span>
+              <h3 class="font-display text-xl font-semibold text-ink mb-2">Ritiro a casa</h3>
+              <p class="text-sm sm:text-base text-ink/80 leading-relaxed">
+                Le chiavi di casa vengono consegnate prima della giornata del servizio. L'accompagnatore ritira il cane direttamente presso l'abitazione nella fascia oraria concordata.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-ink/10 text-xs text-ink/60">
+              Uscite individuali o piccoli gruppi compatibili
+            </div>
+          </div>
+
+          <!-- Passo 2 -->
+          <div class="bg-white/60 border border-ink/10 rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
+            <div>
+              <span class="font-display text-2xl font-bold text-brand block mb-4">02</span>
+              <h3 class="font-display text-xl font-semibold text-ink mb-2">Passeggiata e cura</h3>
+              <p class="text-sm sm:text-base text-ink/80 leading-relaxed">
+                40 minuti di uscita seguendo i suoi ritmi, rigorosamente al guinzaglio e su percorsi pedonali sicuri. Somministrazione di acqua fresca o pappa se indicato.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-ink/10 text-xs text-ink/60">
+              Candidati formati per le emergenze
+            </div>
+          </div>
+
+          <!-- Passo 3 -->
+          <div class="bg-white/60 border border-ink/10 rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
+            <div>
+              <span class="font-display text-2xl font-bold text-brand block mb-4">03</span>
+              <h3 class="font-display text-xl font-semibold text-ink mb-2">Rientro e resoconto</h3>
+              <p class="text-sm sm:text-base text-ink/80 leading-relaxed">
+                Rientro sereno a casa e invio di un aggiornamento con i fatti della passeggiata: comportamento, salute e attività svolte durante l'uscita.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-ink/10 text-xs text-ink/60">
+              Conferma oraria del rientro
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PERCHÉ IL SERVIZIO -->
+    <section class="py-16 sm:py-20 border-b border-ink/10 bg-white/40">
+      <div class="max-w-5xl mx-auto px-6">
+        <div class="mb-12">
+          <h2 class="font-display text-3xl font-semibold text-ink tracking-tight mb-3">
+            Perché scegliere 4break
+          </h2>
+          <p class="text-ink/80 text-base max-w-2xl">
+            I vantaggi distintivi studiati per togliere peso organizzativo a chi lavora fuori casa, senza promesse vaghe.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Vantaggio 1 -->
+          <div class="p-6 border border-ink/10 rounded-2xl bg-paper">
+            <h3 class="font-display text-lg font-semibold text-ink mb-3">
+              1. Cura del cane senza problemi
+            </h3>
+            <p class="text-sm sm:text-base text-ink/80 leading-relaxed">
+              Gestione puntuale e affidabile della routine di metà giornata. Nessuna sovrapposizione o incertezza: garantiamo al cane l'uscita necessaria mentre sei impegnato con il lavoro.
+            </p>
+          </div>
+
+          <!-- Vantaggio 2 -->
+          <div class="p-6 border border-ink/10 rounded-2xl bg-paper">
+            <h3 class="font-display text-lg font-semibold text-ink mb-3">
+              2. Assicurazione inclusa nel prezzo
+            </h3>
+            <p class="text-sm sm:text-base text-ink/80 leading-relaxed">
+              Copertura dedicata inclusa nella tariffa. Le polizze personali dei proprietari non coprono chi custodisce il cane dietro compenso: la nostra copertura interviene su tutto il servizio.
+            </p>
+          </div>
+
+          <!-- Vantaggio 3 -->
+          <div class="p-6 border border-ink/10 rounded-2xl bg-paper">
+            <h3 class="font-display text-lg font-semibold text-ink mb-3">
+              3. Prezzi convenienti
+            </h3>
+            <p class="text-sm sm:text-base text-ink/80 leading-relaxed">
+              Una tariffa chiara e accessibile per uscite regolari. Costi fissi e trasparenti, senza imprevisti o supplementi non dichiarati.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PREZZI -->
+    <section class="py-16 sm:py-24 border-b border-ink/10">
+      <div class="max-w-5xl mx-auto px-6">
+        <div class="mb-12">
+          <h2 class="font-display text-3xl font-semibold text-ink tracking-tight mb-3">
+            Tariffe e dettagli operativi
+          </h2>
+          <p class="text-ink/80 text-base max-w-2xl">
+            Tutto ciò che è compreso nel servizio, strutturato per la massima trasparenza.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+          <!-- Box tariffa base -->
+          <div class="lg:col-span-1 p-8 rounded-2xl bg-brand text-white flex flex-col justify-between">
+            <div>
+              <span class="text-xs uppercase tracking-wider font-semibold text-white/80">Tariffa base</span>
+              <div class="mt-4 mb-2 flex items-baseline">
+                <span class="font-display text-4xl sm:text-5xl font-bold">15,00 €</span>
+                <span class="text-sm text-white/80 ml-2">/ uscita</span>
+              </div>
+              <p class="text-sm text-white/90 mb-6">
+                Durata di 40 minuti con assicurazione dedicata inclusa.
+              </p>
+
+              <div class="border-t border-white/20 pt-4 text-xs text-white/80 space-y-2">
+                <p>• Ritiro e rientro a casa</p>
+                <p>• Acqua fresca o pappa se necessario</p>
+                <p>• Resoconto dettagliato inviato al termine</p>
+              </div>
+            </div>
+
+            <div class="mt-8 pt-4 border-t border-white/20">
+              <span class="text-xs text-white/70 block">Promozione lancio:</span>
+              <span class="text-sm font-semibold text-accent">Prima uscita di prova a 10,50 € (-30%)</span>
+            </div>
+          </div>
+
+          <!-- Tabella e dettagli operativi -->
+          <div class="lg:col-span-2 border border-ink/10 rounded-2xl bg-white/70 p-6 sm:p-8 space-y-6">
+            <h3 class="font-display text-xl font-semibold text-ink">Quadro operativo</h3>
+
+            <dl class="divide-y divide-ink/10 text-sm sm:text-base">
+              <div class="py-3 sm:py-4 flex flex-col sm:flex-row sm:justify-between gap-1">
+                <dt class="font-medium text-ink">Giorni e fasce orarie</dt>
+                <dd class="text-ink/80">Dal lunedì al sabato, dalle 11:30 alle 14:30</dd>
+              </div>
+              <div class="py-3 sm:py-4 flex flex-col sm:flex-row sm:justify-between gap-1">
+                <dt class="font-medium text-ink">Zone iniziali di servizio</dt>
+                <dd class="text-ink/80">Porta Romana, Porta Genova, Calvairate (Milano)</dd>
+              </div>
+              <div class="py-3 sm:py-4 flex flex-col sm:flex-row sm:justify-between gap-1">
+                <dt class="font-medium text-ink">Copertura assicurativa</dt>
+                <dd class="text-ink/80">Inclusa nella tariffa (specifica per custodia a pagamento)</dd>
+              </div>
+              <div class="py-3 sm:py-4 flex flex-col sm:flex-row sm:justify-between gap-1">
+                <dt class="font-medium text-ink">Programma passaparola (referral)</dt>
+                <dd class="text-ink/80">1 uscita con il 30% di sconto ogni volta che un nuovo utente si registra con il tuo codice</dd>
+              </div>
+            </dl>
+
+            <!-- Nota prezzi indicativi -->
+            <div class="mt-6 pt-4 border-t border-ink/10">
+              <p class="text-xs sm:text-sm italic text-ink/70">
+                Prezzi indicativi, da confermare dopo il test.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FORM DI ISCRIZIONE (BLOCCO K3) -->
+    <section id="iscrizione" class="py-16 sm:py-24">
+      <div class="max-w-2xl mx-auto px-6">
+        <div class="text-center mb-10">
+          <h2 class="font-display text-3xl sm:text-4xl font-semibold text-ink tracking-tight mb-3">
+            Entra in lista d’attesa
+          </h2>
+          <p class="text-ink/80 text-base">
+            Compila il modulo per segnalare il tuo interesse per le prime uscite a Porta Romana, Porta Genova o Calvairate.
+          </p>
+        </div>
+
+        <!-- Messaggio di errore -->
+        <div id="form-error" class="hidden mb-6 p-4 rounded-2xl bg-danger/10 border border-danger/20 text-danger text-sm">
+          Si è verificato un errore durante l'invio della richiesta. Riprova tra qualche istante.
+        </div>
+
+        <!-- Pannello di conferma a risposta positiva -->
+        <div id="confirmation-panel" class="hidden p-8 sm:p-10 rounded-2xl bg-white border border-brand/20 shadow-sm text-center">
+          <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-brand/10 flex items-center justify-center text-brand">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+          </div>
+          <h3 class="font-display text-2xl font-semibold text-ink mb-2">Richiesta registrata</h3>
+          <p class="text-ink/80 text-base leading-relaxed">
+            I tuoi dati sono stati ricevuti per questa fase di test. Ti contatteremo non appena avvieremo le disponibilità nella tua zona.
+          </p>
+        </div>
+
+        <!-- Modulo di registrazione -->
+        <form id="waitlist-form" class="bg-white/80 border border-ink/10 rounded-2xl p-6 sm:p-10 space-y-6 shadow-sm">
+          <!-- Campo nascosto: gruppo -->
+          <input type="hidden" name="gruppo" value="gruppo-N">
+
+          <!-- Campo: nome -->
+          <div>
+            <label for="nome" class="block text-sm font-medium text-ink mb-2">
+              Come ti chiami <span class="text-danger">*</span>
+            </label>
+            <input 
+              type="text" 
+              id="nome" 
+              name="nome" 
+              required 
+              class="w-full px-4 py-3 rounded-2xl border border-ink/20 bg-paper focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand/40 text-ink text-sm transition"
+            >
+          </div>
+
+          <!-- Campo: email -->
+          <div>
+            <label for="email" class="block text-sm font-medium text-ink mb-2">
+              La tua email <span class="text-danger">*</span>
+            </label>
+            <input 
+              type="email" 
+              id="email" 
+              name="email" 
+              required 
+              class="w-full px-4 py-3 rounded-2xl border border-ink/20 bg-paper focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand/40 text-ink text-sm transition"
+            >
+          </div>
+
+          <!-- Campo: zona -->
+          <div>
+            <label for="zona" class="block text-sm font-medium text-ink mb-2">
+              Dove lavori <span class="text-danger">*</span>
+            </label>
+            <select 
+              id="zona" 
+              name="zona" 
+              required 
+              class="w-full px-4 py-3 rounded-2xl border border-ink/20 bg-paper focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand/40 text-ink text-sm transition appearance-none"
+            >
+              <option value="" disabled selected>Seleziona la tua zona</option>
+              <option value="Porta Romana">Porta Romana</option>
+              <option value="Porta Genova">Porta Genova</option>
+              <option value="Calvairate">Calvairate</option>
+            </select>
+          </div>
+
+          <!-- Campo: messaggio -->
+          <div>
+            <div class="flex justify-between items-center mb-2">
+              <label for="messaggio" class="block text-sm font-medium text-ink">
+                Lasciaci un tuo suggerimento
+              </label>
+              <span id="char-counter" class="text-xs text-ink/50">0 / 300</span>
+            </div>
+            <textarea 
+              id="messaggio" 
+              name="messaggio" 
+              maxlength="300" 
+              rows="3" 
+              class="w-full px-4 py-3 rounded-2xl border border-ink/20 bg-paper focus:bg-white focus:outline-none focus:ring-2 focus:ring-brand/40 text-ink text-sm transition resize-none"
+            ></textarea>
+          </div>
+
+          <!-- Campo: consenso -->
+          <div class="pt-2">
+            <div class="flex items-start gap-3">
+              <input 
+                type="checkbox" 
+                id="consenso" 
+                name="consenso" 
+                required 
+                class="mt-1 h-4 w-4 rounded border-ink/20 text-brand focus:ring-brand accent-brand cursor-pointer"
+              >
+              <label for="consenso" class="text-sm text-ink/80 cursor-pointer select-none">
+                Accetto che i miei dati siano usati solo per questo esercizio didattico <span class="text-danger">*</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Tasto di invio -->
+          <div class="pt-4">
+            <button 
+              type="submit" 
+              id="submit-btn" 
+              class="w-full py-4 rounded-2xl bg-brand text-white font-medium text-base shadow-sm hover:opacity-95 disabled:opacity-50 disabled:cursor-not-allowed transition"
+            >
+              Entra in lista d’attesa
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. FOOTER -->
+  <footer class="border-t border-ink/10 py-8 bg-paper">
+    <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ink/60">
+      <p class="font-display font-medium text-ink/80 text-sm">4break</p>
+      <p class="text-center sm:text-right">
+        esercizio didattico, dati usati solo per l’esercizio
+      </p>
+    </div>
+  </footer>
+
+  <!-- Script logico -->
+  <script src="script.js"></script>
+</body>
+</html>
