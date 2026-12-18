@@ -1,5 +1,5 @@
 // Costante richiesta con valore segnaposto
-const WEBHOOK_URL = 'INCOLLA_QUI_L_INDIRIZZO_DI_PRODUZIONE_DEL_WEBHOOK';
+const WEBHOOK_URL = 'https://leo07itsar.app.n8n.cloud/webhook-test/31491fac-af5f-49e6-ade7-1665ab24b711';
 
 document.addEventListener('DOMContentLoaded', () => {
   const form = document.getElementById('waitlist-form');
